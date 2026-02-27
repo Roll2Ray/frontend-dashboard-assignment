@@ -1,0 +1,116 @@
+/* ===========================
+   Variables & Dark Mode
+ */
+:root {
+    --bg-color: #f8fafc;
+    --card-bg: #ffffff;
+    --inner-card: #f1f5f9;
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --accent: #6366f1;
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+body.dark-mode {
+    --bg-color: #0f172a;
+    --card-bg: #1e293b;
+    --inner-card: #0f172a;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: 'Inter', system-ui, sans-serif;
+    margin: 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ======
+   Header
+ */
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+h1 { font-size: 1.5rem; }
+
+/* ======
+   Card */
+.card {
+    background-color: var(--card-bg);
+    border-radius: 16px;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 30px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+/* =======
+   Counter */
+.section-label { color: var(--text-secondary); margin-bottom: 0; }
+#counter-value { font-size: 5rem; margin: 10px 0; font-weight: bold; transition: transform 0.15s ease; }
+
+/* =======
+   Buttons
+*/
+.button-group { display: flex; justify-content: center; gap: 12px; }
+
+.btn-icon, .btn-rect {
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.btn-icon { width: 45px; height: 40px; font-size: 1.2rem; }
+.btn-rect { padding: 10px 25px; }
+.load-btn { margin-bottom: 25px; }
+
+.btn-icon:hover,
+.btn-rect:hover { transform: translateY(-2px); opacity: 0.9; }
+.btn-icon:active,
+.btn-rect:active { transform: translateY(0); }
+
+#theme-toggle { background: none; border: none; font-size: 1.5rem; cursor: pointer; }
+
+/* ============
+   User Grid */
+.user-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 15px;
+}
+
+.user-card {
+    background-color: var(--inner-card);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+.user-card h4 { color: var(--accent); margin-top: 0; margin-bottom: 10px; }
+.user-card p { margin: 6px 0; color: var(--text-secondary); }
+.user-card strong { color: var(--text-primary); }
+
+/* ================
+   Error & Loading */
+.loading { text-align: center; color: var(--text-secondary); font-style: italic; }
+.error { color: #ef4444; }

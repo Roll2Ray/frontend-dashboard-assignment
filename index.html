@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+    <header>
+        <div class="header-content">
+            <h1>Student Dashboard</h1>
+            <button id="theme-toggle" title="Toggle Light/Dark Mode">⚙️</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Counter Card -->
+        <section class="card shadow">
+            <p class="section-label">Counter</p>
+            <h2 id="counter-value">0</h2>
+            <div class="button-group">
+                <button id="decrement" class="btn-icon">-</button>
+                <button id="reset" class="btn-rect">Reset</button>
+                <button id="increment" class="btn-icon">+</button>
+            </div>
+        </section>
+
+        <!-- Users Card -->
+        <section class="card shadow">
+            <h3>Users</h3>
+            <button id="load-users" class="btn-rect load-btn">Load Users</button>
+            <div id="user-grid" class="user-grid"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
